@@ -1,0 +1,11 @@
+Homework Assignment 1 — Building a Personal Portfolio Website
+
+Student: Noor Imran
+
+1. GitHub Repository URL:
+   [PASTE YOUR NEW PORTFOLIO REPOSITORY URL HERE]
+
+2. Deployed Website URL:
+   [PASTE YOUR LIVE VERCEL / NETLIFY WEBSITE URL HERE]
+
+Note: both links should be publicly accessible to the instructor.
